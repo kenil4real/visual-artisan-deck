@@ -3,6 +3,7 @@ import productFilmImg from "@/assets/product-film.jpg";
 import droneAerialImg from "@/assets/drone-aerial.jpg";
 import heroProductionImg from "@/assets/hero-production.jpg";
 import testimonialSetImg from "@/assets/testimonial-set.jpg";
+import industrialFilmImg from "@/assets/industrial-film.jpg";
 
 export type BlogBlock =
   { type: "p"; text: string } | { type: "h2"; text: string } | { type: "quote"; text: string };
@@ -21,6 +22,51 @@ export interface BlogPost {
 
 // Newest first: posts[0] is the featured post on /blog.
 export const posts: BlogPost[] = [
+  {
+    slug: "your-reviews-are-doing-the-selling",
+    title: "Your Reviews Are Doing the Selling Before You Ever Pick Up the Phone",
+    date: "2026-10-29",
+    dateLabel: "October 29, 2026",
+    readTime: "3 min read",
+    excerpt:
+      "Most customers read your reviews before they ever call. A thin or stale review profile loses jobs you never knew about. Four fixes that cost nothing.",
+    image: industrialFilmImg,
+    imageAlt: "Camera operator filming inside a large industrial facility",
+    blocks: [
+      {
+        type: "p",
+        text: "I watch this happen every week. A business owner tells me the phones are slow, and then we look at what a customer sees before calling. Twelve reviews, the newest from eight months ago, and two unanswered complaints sitting right at the top. The customer never calls. The owner never knows they lost the job, because the loss happened silently, on a phone screen, before any conversation.",
+      },
+      { type: "h2", text: "Ask at the moment it went well" },
+      {
+        type: "p",
+        text: "The best time to ask for a review is right after you delivered, when the customer is happy and the job is fresh. Not next quarter, not in a newsletter. A short personal message with one link beats a printed card every time. Make it one tap, not a scavenger hunt. If a customer has to create an account or figure out which platform you mean, you have already lost them.",
+      },
+      { type: "h2", text: "Fresh reviews beat a pile of old ones" },
+      {
+        type: "p",
+        text: "A business with 200 reviews from three years ago looks less alive than a business with 40 reviews from the last three months. Search engines and customers both read recency as proof you are still doing good work. A steady trickle, two or three a week, does more for your profile than a one-time push ever will. Put the ask into the normal closeout routine so it happens without anyone remembering to do it.",
+      },
+      { type: "h2", text: "Answer every review, especially the bad ones" },
+      {
+        type: "p",
+        text: "Your reply is not really for the person who wrote the review. It is for the fifty people reading it afterward. A short, human reply to a complaint does more selling than a page of five-star praise. Own what went wrong, say what you changed, and take the fix offline. Never argue in public, and never post a canned response. Readers can tell the difference in one sentence, and they judge you for it.",
+      },
+      { type: "h2", text: "Never buy reviews, and never trade for them" },
+      {
+        type: "p",
+        text: "Paid reviews get flagged, removed, and sometimes they take your profile down with them. Incentives that require a positive review break platform rules too. The honest shortcut is simpler: do good work, ask the happy customers, and fix the problems the unhappy ones name. One handled complaint on your profile is worth more than ten perfect reviews nobody quite believes.",
+      },
+      {
+        type: "quote",
+        text: "Your reviews are your storefront now. Customers walk past it long before they walk through your door.",
+      },
+      {
+        type: "p",
+        text: "Start this week: pick twenty recent customers, send each one a personal ask with a single link, and reply to every review you have not answered yet. That is a full reputation program, and it costs nothing but twenty minutes of follow-through.",
+      },
+    ],
+  },
   {
     slug: "your-email-list-is-your-highest-roi-channel",
     title: "Your Email List Is Your Highest-ROI Channel. You're Treating It Like a Chore.",
