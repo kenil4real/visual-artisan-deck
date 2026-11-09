@@ -23,6 +23,63 @@ export interface BlogPost {
 // Newest first: posts[0] is the featured post on /blog.
 export const posts: BlogPost[] = [
   {
+    slug: "your-contact-form-is-where-the-job-gets-lost",
+    title: "Your Contact Form Is Where the Job Gets Lost",
+    date: "2026-11-09",
+    dateLabel: "November 9, 2026",
+    readTime: "3 min read",
+    excerpt:
+      "Most small business websites lose leads at the contact form, not the homepage. What to cut, what to say, and a two-minute test you can run today.",
+    image: photographySetImg,
+    imageAlt: "Photographer shooting a model in a red dress in a studio",
+    blocks: [
+      {
+        type: "p",
+        text: "Most small business websites don't lose jobs on the homepage. They lose them one step later, on the contact form, and nobody notices, because a lost lead doesn't show up anywhere.",
+      },
+      {
+        type: "p",
+        text: "It's the first thing we look at when we review a site. The pages look fine. The ads bring people in. Then the visitor hits a form with nine fields, a dropdown asking how they heard about you, and a button that says \"Submit.\" Some of them fill it out. Plenty don't, and they call the next business on the list.",
+      },
+      { type: "h2", text: "Ask for less" },
+      {
+        type: "p",
+        text: "Every field you add is a reason to leave. On a phone, every extra field also means more scrolling and more typing with one thumb. For most service businesses, you need three things to call someone back: a name, a phone number or email, and what they need. Address, budget, timeline, best time to call: ask all of that on the call, once the person already feels heard.",
+      },
+      {
+        type: "p",
+        text: "If a field is there because someone wanted it \"for the CRM,\" that's an internal problem showing up on your customer's screen.",
+      },
+      { type: "h2", text: "Tell them what happens next" },
+      {
+        type: "p",
+        text: "A button that says \"Submit\" tells the visitor nothing. \"Get my quote\" or \"Request a callback\" tells them what they're getting. After they press it, the page should say exactly what happens: who will reach out, how, and roughly when. Then keep that promise. Send a short confirmation email too, from an address someone actually reads. It reassures the customer and gives them an easy way to add a detail they forgot. A form that disappears into silence teaches people not to trust the next one.",
+      },
+      { type: "h2", text: "Speed beats design" },
+      {
+        type: "p",
+        text: "The best form in the world doesn't help if the reply comes two days later. By then the customer has booked someone else. The businesses that win online are rarely the ones with the fanciest site. They're the ones who answer first.",
+      },
+      {
+        type: "p",
+        text: "You don't need new software to fix this. You need one person whose job is to check new inquiries several times a day, and a short reply ready to send. If you can't answer quickly, say so on the confirmation page and give a real time. \"We'll call you by 3 PM\" beats \"We'll be in touch\" every time.",
+      },
+      { type: "h2", text: "Test it yourself, today" },
+      {
+        type: "p",
+        text: "Open your website on your phone. Find the contact form. Fill it out with your own details and press the button. Then wait and see what happens.",
+      },
+      {
+        type: "p",
+        text: "Most owners have never done this. When they do, they often find something broken: a form that sends to an old email address, a confirmation page that never loads, a phone field that rejects dashes. Each one is a job you paid to attract and then turned away at the door.",
+      },
+      {
+        type: "p",
+        text: "Fix the form before you spend another dollar sending people to it.",
+      },
+    ],
+  },
+  {
     slug: "your-reviews-are-doing-the-selling",
     title: "Your Reviews Are Doing the Selling Before You Ever Pick Up the Phone",
     date: "2026-10-29",
