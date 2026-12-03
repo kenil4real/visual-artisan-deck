@@ -64,7 +64,7 @@ function BlogPost() {
               <span aria-hidden="true">·</span>
               <span>{post.readTime}</span>
               <span aria-hidden="true">·</span>
-              <span>By Divya Ramani</span>
+              <span>By the Kekera team</span>
             </p>
           </div>
         </div>

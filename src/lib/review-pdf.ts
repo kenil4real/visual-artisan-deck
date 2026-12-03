@@ -196,7 +196,7 @@ export function buildReviewPdf(audit: AuditResult): Promise<Buffer> {
     doc.font("Helvetica-Bold").fontSize(15).fillColor(PAPER)
       .text("Want the 3-minute video walkthrough?", 84, boxY + 22, { width: W - 168 });
     doc.font("Helvetica").fontSize(10.5).fillColor("#C9BFA9")
-      .text("Book a Growth Call and Divya records it just for you — your scores, your site, what she'd fix first. No pitch.", 84, boxY + 50, { width: W - 168 });
+      .text("Book a Growth Call and our team records it just for you — your scores, your site, what we would fix first. No pitch.", 84, boxY + 50, { width: W - 168 });
     doc.link(84, boxY + 96, 220, 36, BOOK_CALL_URL);
     doc.rect(84, boxY + 96, 220, 36).fill(ACCENT);
     doc.font("Helvetica-Bold").fontSize(12).fillColor("#FFFFFF")
