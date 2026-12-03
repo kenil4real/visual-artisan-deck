@@ -12,7 +12,7 @@ import {
   type ReviewVars,
 } from "../../lib/review-emails";
 
-const FROM = "Divya Ramani <Divyaramani@kekerainc.com>";
+const FROM = "Kekera Inc. <Divyaramani@kekerainc.com>";
 const NOTIFY = "Divyaramani@kekerainc.com";
 const DAY = 86_400_000;
 
@@ -90,10 +90,10 @@ export const Route = createFileRoute("/api/growth-review")({
         try {
           audit = await runAudit(host);
         } catch {
-          // Site unreachable: be honest, tell them, and loop Divya in.
+          // Site unreachable: be honest and tell them.
           const msg = {
             subject: `We couldn't scan ${host} — let's do it by hand`,
-            text: `Hi there,\n\nI tried to run your Growth Review on ${host} but couldn't reach the site (it may block automated visits, or be temporarily down).\n\nReply to this email and I'll run the review by hand — same 5-page PDF, same 1–10 scores.\n\n— Divya\n\nDivya Ramani\nKekera Inc.\nDivyaramani@kekerainc.com`,
+            text: `Hi there,\n\nI tried to run your Growth Review on ${host} but couldn't reach the site (it may block automated visits, or be temporarily down).\n\nReply to this email and our team will run the review by hand — same 5-page PDF, same 1–10 scores.\n\n— The Kekera team\n\nKekera Inc.\nDivyaramani@kekerainc.com`,
           };
           await sendOrThrow({ from: FROM, to: email, subject: msg.subject, text: msg.text, headers: unsub });
           await sendOrThrow({
@@ -149,7 +149,7 @@ export const Route = createFileRoute("/api/growth-review")({
               });
             }
           }
-          // 4. notify Kenil/Divya with the lead + scores (skipped in test mode)
+          // 4. notify the team inbox with the lead + scores (skipped in test mode)
           if (!isTest) {
           const dimLines = audit.dimensions
             .map((d) => `- ${d.name}: ${d.score.toFixed(1)}/10`)
