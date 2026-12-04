@@ -40,7 +40,7 @@ export const Route = createFileRoute("/")({
           name: "Kekera Inc.",
           description,
           url: "https://www.kekerainc.com/",
-          email: "Divyaramani@kekerainc.com",
+          email: "contact@kekerainc.com",
         }),
       },
     ],

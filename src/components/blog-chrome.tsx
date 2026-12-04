@@ -80,7 +80,7 @@ export function BlogFooter() {
             A full-service growth agency: creative, ads, web, and AI analytics under one roof.
           </p>
           <p className="f-contact">
-            <a href="mailto:Divyaramani@kekerainc.com">Divyaramani@kekerainc.com</a>
+            <a href="mailto:contact@kekerainc.com">contact@kekerainc.com</a>
             <br />
             We reply within one business day.
           </p>
@@ -112,7 +112,7 @@ export function BlogFooter() {
               <a href="/#contact">Get My Kekera Growth Review</a>
             </li>
             <li>
-              <a href="mailto:Divyaramani@kekerainc.com?subject=Growth%20call%20request">
+              <a href="mailto:contact@kekerainc.com?subject=Growth%20call%20request">
                 Book a Growth Call
               </a>
             </li>

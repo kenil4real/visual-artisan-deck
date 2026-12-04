@@ -21,7 +21,7 @@ export interface Email {
 }
 
 const BOOK_CALL_HREF =
-  "mailto:Divyaramani@kekerainc.com?subject=Growth%20call%20request";
+  "mailto:contact@kekerainc.com?subject=Growth%20call%20request";
 const BOOK_CALL_TEXT =
   "Book a Growth Call: just reply to this email and we'll set it up.";
 const BOOK_CALL_HTML =
@@ -38,14 +38,14 @@ function wrapHtml(body: string): string {
 <div style="max-width:560px;margin:0 auto;padding:32px 24px;font-family:Georgia,'Times New Roman',serif;color:#181410;font-size:16px;line-height:1.65;">
 ${ps}
 <p style="margin:24px 0 0 0;">- The Kekera team</p>
-<p style="margin:4px 0 0 0;font-size:14px;color:#6B6257;">Kekera Inc.<br><a href="mailto:Divyaramani@kekerainc.com" style="color:#E8490F;">Divyaramani@kekerainc.com</a></p>
+<p style="margin:4px 0 0 0;font-size:14px;color:#6B6257;">Kekera Inc.<br><a href="mailto:contact@kekerainc.com" style="color:#E8490F;">contact@kekerainc.com</a></p>
 <hr style="border:0;border-top:1px solid #DCD2BE;margin:28px 0 12px 0;">
 <p style="font-size:12px;color:#8A8172;">${UNSUB}</p>
 </div></body></html>`;
 }
 
 function textFooter(body: string): string {
-  return `${body}\n\n- The Kekera team\n\nKekera Inc.\nDivyaramani@kekerainc.com\n\n---\n${UNSUB}`;
+  return `${body}\n\n- The Kekera team\n\nKekera Inc.\ncontact@kekerainc.com\n\n---\n${UNSUB}`;
 }
 
 export function confirmationEmail(v: ReviewVars): Email {

@@ -15,7 +15,7 @@ const GOOD = "#2E7D4F";
 const BAD = "#B23A1D";
 
 const BOOK_CALL_URL =
-  "mailto:Divyaramani@kekerainc.com?subject=Growth%20call%20request";
+  "mailto:contact@kekerainc.com?subject=Growth%20call%20request";
 
 function paintPaper(doc: PDFKit.PDFDocument) {
   doc.rect(0, 0, doc.page.width, doc.page.height).fill(PAPER);
@@ -27,7 +27,7 @@ function footer(doc: PDFKit.PDFDocument, n: number) {
     .font("Helvetica")
     .fontSize(8)
     .fillColor(MUTED)
-    .text("Prepared by Kekera Inc.  ·  Divyaramani@kekerainc.com", 60, y, {
+    .text("Prepared by Kekera Inc.  ·  contact@kekerainc.com", 60, y, {
       width: doc.page.width - 120,
       align: "center",
     })
@@ -202,7 +202,7 @@ export function buildReviewPdf(audit: AuditResult): Promise<Buffer> {
     doc.font("Helvetica-Bold").fontSize(12).fillColor("#FFFFFF")
       .text("Book a Growth Call  →", 84, boxY + 108, { width: 220, align: "center" });
     doc.font("Helvetica").fontSize(9).fillColor("#C9BFA9")
-      .text("Divyaramani@kekerainc.com  ·  We reply within one business day.", 84, boxY + 144, { width: W - 168 });
+      .text("contact@kekerainc.com  ·  We reply within one business day.", 84, boxY + 144, { width: W - 168 });
 
     footer(doc, 5);
     doc.end();
