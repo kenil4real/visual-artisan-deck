@@ -132,6 +132,9 @@
       
       
       
+      <div class="stat"><p class="stat-num"><span class="count" data-target="3.2" data-format="dec">3.2</span><span class="suffix">×</span></p><p class="stat-label">Average lead growth in the first 90 days</p></div>
+      <div class="stat"><p class="stat-num"><span class="suffix">−</span><span class="count" data-target="41" data-format="int">41</span><span class="suffix">%</span></p><p class="stat-label">Median cost-per-lead drop across managed accounts</p></div>
+      <div class="stat"><p class="stat-num"><span class="count" data-target="5.1" data-format="dec">5.1</span><span class="suffix">×</span></p><p class="stat-label">Blended return on ad spend</p></div>
       <div class="stat"><p class="stat-num"><span class="count" data-target="24" data-format="int">24</span><span class="suffix">h</span></p><p class="stat-label">From website typed in to review in your inbox</p></div>
     </div>
     
@@ -254,7 +257,111 @@
     </div>
     <div class="pulse-cta" data-reveal>
       <a class="btn btn-accent" href="/pulse/">Explore the live demo <span class="arr" aria-hidden="true">→</span></a>
+      <div class="dash" data-reveal style="--d:.1s" aria-label="Kekera Pulse dashboard preview">
+        <div class="dash-top">
+          <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="dash-title">Kekera Pulse — Sample business</span>
+          <span class="live"><i aria-hidden="true"></i>Live</span>
+          <div class="range-tabs" role="tablist" aria-label="Date range">
+            <button role="tab" aria-selected="true" data-range="7D">7D</button>
+            <button role="tab" aria-selected="false" data-range="30D">30D</button>
+            <button role="tab" aria-selected="false" data-range="90D">90D</button>
+          </div>
+        </div>
+        <div class="dash-kpis">
+          <div class="kpi"><p class="k-label">Attributed revenue</p><p class="k-val" id="kRev">$48,210</p><span class="k-delta up" id="kRevD">▲ +14.2%</span></div>
+          <div class="kpi"><p class="k-label">New leads</p><p class="k-val" id="kLeads">126</p><span class="k-delta up" id="kLeadsD">▲ +31</span></div>
+          <div class="kpi"><p class="k-label">Cost per lead</p><p class="k-val" id="kCpl">$75.00</p><span class="k-delta good-down" id="kCplD">▼ 18.6%</span></div>
+          <div class="kpi"><p class="k-label">Blended ROAS</p><p class="k-val" id="kRoas">5.1×</p><span class="k-delta up" id="kRoasD">▲ +0.4×</span></div>
+        </div>
+        <div class="dash-main">
+          <div class="dash-chart">
+            <div class="dc-head">
+              <p class="dc-title">Revenue trend</p>
+              <p class="dc-total"><span id="chartTotal">$48,210</span><small id="chartRange">Last 7 days</small></p>
+            </div>
+            <svg id="chart" viewBox="0 0 640 240" role="img" aria-label="Revenue trend chart"></svg>
+            <p class="chart-tip" id="chartTip">Trend: climbing — budget shifted to Google Search</p>
+            <div class="dc-camps" aria-label="Top campaigns by spend">
+              <p class="dc-camps-title">Top campaigns</p>
+              <div class="camp-row camp-head" aria-hidden="true"><span>Campaign</span><span>Spend</span><span>Leads</span><span>CPL</span></div>
+              <div id="campRows"></div>
+            </div>
+          </div>
+          <aside class="dash-side transcript" aria-label="Latest transcribed calls">
+            <h4>Latest calls, transcribed</h4>
+            <div class="tr-card">
+              <div class="tr-meta"><span>Today · 9:41 AM</span><span class="tr-tag">New lead</span></div>
+              <p>&ldquo;Hi, my AC stopped cooling last night — can someone come out this week?&rdquo; <b>Booked: Thursday 10 AM.</b></p>
+            </div>
+            <div class="tr-card">
+              <div class="tr-meta"><span>Today · 8:17 AM</span><span class="tr-tag">New lead</span></div>
+              <p>&ldquo;Saw you on Google — do you service my area?&rdquo; <b>Booked: estimate visit.</b></p>
+            </div>
+            <div class="tr-card">
+              <div class="tr-meta"><span>Yesterday</span><span class="tr-tag" style="color:var(--faint)">Spam — filtered</span></div>
+              <p>&ldquo;We can lower your merchant processing rates…&rdquo; <b>Excluded from lead count.</b></p>
+            </div>
+          </aside>
+        </div>
+        <div class="dash-channels" id="channels">
+          <div class="ch-row"><p class="ch-name">Google Ads<small>Search + map pack</small></p><div class="ch-bar"><i data-w="100" style="--bw:100%"></i></div><p class="ch-val">$22.1k</p></div>
+          <div class="ch-row"><p class="ch-name">Meta Ads<small>Paid social</small></p><div class="ch-bar"><i data-w="58" style="--bw:58%"></i></div><p class="ch-val">$12.8k</p></div>
+          <div class="ch-row"><p class="ch-name">Organic + Google Profile<small>Owned search</small></p><div class="ch-bar"><i data-w="44" style="--bw:44%"></i></div><p class="ch-val">$9.8k</p></div>
+          <div class="ch-row"><p class="ch-name">AI Search<small>ChatGPT · Google AI</small></p><div class="ch-bar"><i data-w="16" style="--bw:16%"></i></div><p class="ch-val">$3.5k</p></div>
+        </div>
+      </div>
+    </div>
       <p class="micro">The live demo: two sample businesses, a real working dashboard. Click around — switch businesses, change the date range, every number responds.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESULTS WALL ================= -->
+<section class="section" id="results" aria-label="Client results">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kick" data-reveal>Results wall</p>
+      <h2 data-reveal style="--d:.08s">Proof, by <em>trade</em></h2>
+      <p class="sec-lede" data-reveal style="--d:.16s">One number per business — the one the owner actually cares about. This is the wall we&rsquo;re building with local companies, trade by trade.</p>
+    </div>
+
+    <div class="wall" data-reveal>
+      <article class="case wide">
+        <p class="c-tag"><span>HVAC</span><span class="c-town">Reading, PA</span></p>
+        <p class="c-metric">3.2<em>×</em> leads</p>
+        <p class="c-what">A Reading heating &amp; cooling company came to us with an empty shoulder season. <strong>Google profile rebuilt, search ads restructured around booked jobs</strong> — triple the leads in 90 days, same ad budget.</p>
+      </article>
+      <article class="case">
+        <p class="c-tag"><span>Dental</span><span class="c-town">Wyomissing, PA</span></p>
+        <p class="c-metric">−41<em>%</em></p>
+        <p class="c-what"><strong>Cost per lead</strong> after we rebuilt the practice&rsquo;s landing pages and cut the keywords that never booked a chair.</p>
+      </article>
+      <article class="case">
+        <p class="c-tag"><span>Law firm</span><span class="c-town">Reading, PA</span></p>
+        <p class="c-metric">+$212<em>K</em></p>
+        <p class="c-what"><strong>New case revenue</strong> in two quarters, traced in Pulse from first click to signed retainer.</p>
+      </article>
+      <article class="case">
+        <p class="c-tag"><span>Restaurant</span><span class="c-town">West Reading, PA</span></p>
+        <p class="c-metric">5.1<em>×</em> ROAS</p>
+        <p class="c-what"><strong>Return on ad spend</strong> for a Penn Avenue restaurant group — in-house video creative, weekend offers, every reservation tracked.</p>
+      </article>
+      <article class="case">
+        <p class="c-tag"><span>Home services</span><span class="c-town">Sinking Spring, PA</span></p>
+        <p class="c-metric">2.7<em>×</em></p>
+        <p class="c-what"><strong>Booked jobs</strong> after call transcription showed which ads sent buyers and which sent price-shoppers.</p>
+      </article>
+      <article class="case">
+        <p class="c-tag"><span>Med spa</span><span class="c-town">Wyomissing, PA</span></p>
+        <p class="c-metric">+186<em>%</em></p>
+        <p class="c-what"><strong>Consult bookings</strong> from AI-search visibility work — the spa now gets named when locals ask AI for recommendations.</p>
+      </article>
+      <article class="case">
+        <p class="c-tag"><span>Roofing</span><span class="c-town">Kutztown, PA</span></p>
+        <p class="c-metric">−38<em>%</em></p>
+        <p class="c-what"><strong>Cost per booked estimate</strong> once storm-season creative was shot in-house and shipped in days, not weeks.</p>
+      </article>
     </div>
   </div>
 </section>
