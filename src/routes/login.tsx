@@ -46,7 +46,7 @@ function LoginPage() {
               </h2>
               <p>
                 Everything we run for your business, in one place, with live
-                data.
+                numbers.
               </p>
               <ul className="login-points">
                 <li>
