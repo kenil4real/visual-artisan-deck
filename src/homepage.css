@@ -165,3 +165,7 @@
 @keyframes login-underline{to{background-size:100% 3px}}
 @media (max-width:860px){.kekera-home .login-shell{grid-template-columns:1fr}.kekera-home .login-pitch{padding:26px}}
 @media (prefers-reduced-motion:reduce){.kekera-home .login-pitch,.kekera-home .login-pitch::after,.kekera-home .login-points li,.kekera-home .login-card,.kekera-home .login-card h1 em,.kekera-home .login-field,.kekera-home .login-note{animation:none}.kekera-home .login-submit{transition:none}}
+
+/* homepage nav: reply line under Client Login without widening the gap */
+.kekera-home .nav-ctas-home{position:relative}
+.kekera-home .nav-ctas-home .micro{position:absolute;right:0;top:calc(100% + 3px);white-space:nowrap}
