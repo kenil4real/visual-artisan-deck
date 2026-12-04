@@ -6,6 +6,7 @@ const NAV = [
   { label: "Results", href: "/#results" },
   { label: "Pricing", href: "/#pricing" },
   { label: "About", href: "/#about" },
+  { label: "Client Login", href: "/login" },
 ];
 
 export function BlogHeader() {
