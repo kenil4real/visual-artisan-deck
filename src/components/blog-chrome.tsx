@@ -6,7 +6,6 @@ const NAV = [
   { label: "Results", href: "/#results" },
   { label: "Pricing", href: "/#pricing" },
   { label: "About", href: "/#about" },
-  { label: "Client Login", href: "/login" },
 ];
 
 export function BlogHeader() {
@@ -31,7 +30,7 @@ export function BlogHeader() {
               </Link>
             </li>
           </ul>
-          <span className="nav-ctas">
+          <span className="nav-ctas" style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
             <a className="btn btn-accent nav-cta" href="/login">Client Login</a>
             <a className="btn btn-ghost nav-cta" href="/#contact">
               Get My Kekera Growth Review
