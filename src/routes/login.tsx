@@ -45,8 +45,8 @@ function LoginPage() {
                 Your leads, calls, and reviews. <em>One login.</em>
               </h2>
               <p>
-                Everything we run for your business, in one place, in plain
-                words.
+                Everything we run for your business, in one place, updated
+                every week.
               </p>
               <ul className="login-points">
                 <li>
