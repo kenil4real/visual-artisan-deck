@@ -31,72 +31,116 @@ export const Route = createFileRoute("/login")({
 
 function LoginPage() {
   const [sent, setSent] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
   return (
     <div className="kekera-home">
       <BlogHeader />
 
-      <section className="section" aria-label="Client login">
-        <div className="wrap" style={{ maxWidth: 520, background: "#fffdf7", border: "1px solid #ddd3bd", borderRadius: 12, padding: "32px 28px", marginTop: 24, marginBottom: 24 }}>
-          <p className="kick">Kekera Client Portal</p>
-          <h1>Welcome back.</h1>
-          <p className="sec-lede">
-            Sign in to see your leads, calls, reviews, and what we did this week.
-          </p>
+      <section className="login-section" aria-label="Client login">
+        <div className="wrap">
+          <div className="login-shell">
+            <div className="login-pitch">
+              <p className="kick">Kekera Client Portal</p>
+              <h2>
+                Your leads, calls, and reviews. <em>One login.</em>
+              </h2>
+              <p>
+                Everything we run for your business, in one place, in plain
+                words.
+              </p>
+              <ul className="login-points">
+                <li>
+                  <b>01</b> Leads and calls as they come in
+                </li>
+                <li>
+                  <b>02</b> Reviews answered on time
+                </li>
+                <li>
+                  <b>03</b> What we did this week, and what is next
+                </li>
+              </ul>
+            </div>
 
-          {sent ? (
-            <p role="status">
-              Portal access is invite-only. If you are a Kekera client, email{" "}
-              <a href="mailto:contact@kekerainc.com?subject=Portal%20access">
-                contact@kekerainc.com
-              </a>{" "}
-              and we will send your sign-in link.
+            <div className="login-card">
+            <p className="kick">Kekera Client Portal</p>
+            <h1>
+              Welcome <em>back.</em>
+            </h1>
+            <p className="login-lede">
+              Sign in to see your leads, calls, reviews, and what we did this
+              week.
             </p>
-          ) : (
+
             <form
+              className="login-form"
               onSubmit={(e) => {
                 e.preventDefault();
                 setSent(true);
               }}
             >
-              <p>
+              <div className="login-field">
                 <label htmlFor="login-email">Email</label>
-                <br />
                 <input
                   id="login-email"
                   type="email"
                   required
+                  autoComplete="email"
                   placeholder="you@yourbusiness.com"
-                  style={{ width: "100%", padding: 12, border: "1px solid #cbbfa3", borderRadius: 8, boxSizing: "border-box" }}
                 />
-              </p>
-              <p>
+              </div>
+              <div className="login-field">
                 <label htmlFor="login-password">Password</label>
-                <br />
-                <input
-                  id="login-password"
-                  type="password"
-                  required
-                  placeholder="Your password"
-                  style={{ width: "100%", padding: 12, border: "1px solid #cbbfa3", borderRadius: 8, boxSizing: "border-box" }}
-                />
-              </p>
-              <p>
-                <button className="btn btn-accent btn-block" type="submit" style={{ width: "100%", justifyContent: "center" }}>
-                  Sign in
-                </button>
-              </p>
+                <div className="login-pass">
+                  <input
+                    id="login-password"
+                    type={showPassword ? "text" : "password"}
+                    required
+                    autoComplete="current-password"
+                    placeholder="Your password"
+                  />
+                  <button
+                    type="button"
+                    className="login-toggle"
+                    onClick={() => setShowPassword((v) => !v)}
+                    aria-label={showPassword ? "Hide password" : "Show password"}
+                  >
+                    {showPassword ? "Hide" : "Show"}
+                  </button>
+                </div>
+              </div>
+              <button className="btn btn-accent login-submit" type="submit">
+                Sign in
+              </button>
             </form>
-          )}
 
-          <p>
-            <a href="mailto:contact@kekerainc.com?subject=Portal%20access">
-              Forgot your password?
-            </a>
-          </p>
-          <p>
-            Clients only. Need access? Email{" "}
-            <a href="mailto:contact@kekerainc.com">contact@kekerainc.com</a>.
-          </p>
+            {sent ? (
+              <p className="login-note" role="status">
+                Portal access is invite-only. If you are a Kekera client,
+                email{" "}
+                <a href="mailto:contact@kekerainc.com?subject=Portal%20access">
+                  contact@kekerainc.com
+                </a>{" "}
+                and we will send your sign-in link.
+              </p>
+            ) : null}
+
+            <div className="login-help">
+              <a href="mailto:contact@kekerainc.com?subject=Portal%20access">
+                Forgot your password?
+              </a>
+              <span>
+                Need access?{" "}
+                <a href="mailto:contact@kekerainc.com">
+                  contact@kekerainc.com
+                </a>
+              </span>
+            </div>
+
+              <p className="login-meta">
+                Clients only. We reply within one business day.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
