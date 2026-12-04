@@ -32,9 +32,7 @@ export function BlogHeader() {
           </ul>
           <span className="nav-ctas" style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
             <a className="btn btn-accent nav-cta" href="/login">Client Login</a>
-            <a className="btn btn-ghost nav-cta" href="/#contact">
-              Get My Kekera Growth Review
-            </a>
+
             <span className="micro">We reply within one business day</span>
           </span>
           <button
