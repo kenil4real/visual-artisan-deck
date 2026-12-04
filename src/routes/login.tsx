@@ -36,7 +36,7 @@ function LoginPage() {
       <BlogHeader />
 
       <section className="section" aria-label="Client login">
-        <div className="wrap" style={{ maxWidth: 520 }}>
+        <div className="wrap" style={{ maxWidth: 520, background: "#fffdf7", border: "1px solid #ddd3bd", borderRadius: 12, padding: "32px 28px", marginTop: 24, marginBottom: 24 }}>
           <p className="kick">Kekera Client Portal</p>
           <h1>Welcome back.</h1>
           <p className="sec-lede">
@@ -66,7 +66,7 @@ function LoginPage() {
                   type="email"
                   required
                   placeholder="you@yourbusiness.com"
-                  style={{ width: "100%", padding: 12 }}
+                  style={{ width: "100%", padding: 12, border: "1px solid #cbbfa3", borderRadius: 8, boxSizing: "border-box" }}
                 />
               </p>
               <p>
@@ -77,11 +77,11 @@ function LoginPage() {
                   type="password"
                   required
                   placeholder="Your password"
-                  style={{ width: "100%", padding: 12 }}
+                  style={{ width: "100%", padding: 12, border: "1px solid #cbbfa3", borderRadius: 8, boxSizing: "border-box" }}
                 />
               </p>
               <p>
-                <button className="btn btn-accent btn-block" type="submit">
+                <button className="btn btn-accent btn-block" type="submit" style={{ width: "100%", justifyContent: "center" }}>
                   Sign in
                 </button>
               </p>

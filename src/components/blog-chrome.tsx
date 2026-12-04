@@ -32,7 +32,8 @@ export function BlogHeader() {
             </li>
           </ul>
           <span className="nav-ctas">
-            <a className="btn btn-accent nav-cta" href="/#contact">
+            <a className="btn btn-accent nav-cta" href="/login">Client Login</a>
+            <a className="btn btn-ghost nav-cta" href="/#contact">
               Get My Kekera Growth Review
             </a>
             <span className="micro">We reply within one business day</span>
