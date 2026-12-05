@@ -81,6 +81,8 @@ export function BlogFooter() {
           <p className="f-contact">
             <a href="mailto:contact@kekerainc.com">contact@kekerainc.com</a>
             <br />
+            <a href="tel:+14453223008">(445) 322-3008</a>
+            <br />
             We reply within one business day.
           </p>
         </div>

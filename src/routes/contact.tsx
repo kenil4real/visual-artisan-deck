@@ -11,13 +11,13 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Contact Kekera Inc. Email contact@kekerainc.com or request a free Kekera Growth Review. We reply within one business day.",
+          "Contact Kekera Inc. Call (445) 322-3008, email contact@kekerainc.com, or request a free Kekera Growth Review. We reply within one business day.",
       },
       { property: "og:title", content: "Contact — Kekera Inc." },
       {
         property: "og:description",
         content:
-          "Email contact@kekerainc.com or request a free Kekera Growth Review. We reply within one business day.",
+          "Call (445) 322-3008, email contact@kekerainc.com, or request a free Kekera Growth Review. We reply within one business day.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/contact" },
@@ -43,8 +43,8 @@ function ContactPage() {
           </h1>
           <p className="sec-lede">
             Email us at{" "}
-            <a href="mailto:contact@kekerainc.com">contact@kekerainc.com</a>. We reply within one
-            business day.
+            <a href="mailto:contact@kekerainc.com">contact@kekerainc.com</a> or call{" "}
+            <a href="tel:+14453223008">(445) 322-3008</a>. We reply within one business day.
           </p>
         </div>
       </header>

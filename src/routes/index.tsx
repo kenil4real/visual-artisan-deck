@@ -41,6 +41,7 @@ export const Route = createFileRoute("/")({
           description,
           url: "https://www.kekerainc.com/",
           email: "contact@kekerainc.com",
+          telephone: "+1-445-322-3008",
         }),
       },
     ],
